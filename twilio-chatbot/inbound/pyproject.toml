@@ -9,5 +9,6 @@ dependencies = [
   "pipecatcloud>=0.2.4",
   "twilio",
   "torch",
-  "torchaudio"
+  "torchaudio",
+  "nvidia-cudnn-cu12"
 ]
